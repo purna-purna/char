@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10dp"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="1">
+
+                <TextView
+                    android:id="@+id/txt_step"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:text="Step"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/text_size"
+                    android:textStyle="normal" />
+
+                <TextView
+                    android:id="@+id/tab_count_2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:text="3/3"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/text_size"
+                    android:textStyle="normal" />
+
+                <TextView
+                    android:id="@+id/txt_upload_documet"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:text="Upload Documents"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/text_size"
+                    android:textStyle="normal" />
+
+            </LinearLayout>
+            // 3.1
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/text_margin"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <TextView
+                    android:id="@+id/txt_photoid"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:layout_marginBottom="10dp"
+                    android:layout_weight=".8"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:text="3.1 Upload Picture"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/document_text"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txt_upload_self_image"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="3dp"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:layout_marginBottom="10dp"
+                    android:layout_weight=".7"
+                    android:background="@drawable/download_shape"
+                    android:drawableRight="@drawable/ic_download"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:paddingLeft="5dp"
+                    android:text="myimage.png"
+                    android:singleLine="true"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/document_text"
+                    android:textStyle="bold"
+                    android:padding="3dp"/>
+
+                <LinearLayout
+                    android:id="@+id/layout_self_image"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"
+                    android:layout_marginTop="40dp"
+                    android:layout_weight=".5"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/image_self"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:layout_gravity="center"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/ic_upload_nurse" />
+
+                    <TextView
+                        android:id="@+id/txt_clicktoupload"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="5dp"
+                        android:gravity="center"
+                        android:text="Click to upload image"
+                        android:textColor="@color/color_gunmetal"
+                        android:textSize="@dimen/document_text"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/type"
+                android:textColor="@color/color_gunmetal"
+                android:textSize="@dimen/document_text"/>
+
+            <LinearLayout
+                android:id="@+id/layout_spn"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:background="@drawable/edt_patient_shape"
+                android:layout_marginTop="5dp"
+                android:layout_marginRight="10dp">
+
+                <Spinner
+                    android:id="@+id/spn_patient_photo"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+
+            </LinearLayout>
+
+            //3.2
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <TextView
+                    android:id="@+id/txt_idproof"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="3dp"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:layout_marginBottom="10dp"
+                    android:layout_weight=".8"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:text="3.2 Upload Photo ID Proof"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/document_text"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txt_photo_id_proof"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:layout_marginBottom="10dp"
+                    android:layout_weight=".7"
+                    android:background="@drawable/download_shape"
+                    android:drawableRight="@drawable/ic_download"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:paddingLeft="5dp"
+                    android:singleLine="true"
+                    android:text=""
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/document_text"
+                    android:textStyle="bold"
+                    android:padding="3dp"/>
+
+                <LinearLayout
+                    android:id="@+id/layout_photo_id_proof"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"
+                    android:layout_marginTop="40dp"
+                    android:layout_weight=".5"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/image_photo_proof"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:layout_gravity="center"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/ic_upload_nurse" />
+
+                    <TextView
+                        android:id="@+id/txt_image_upload"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="5dp"
+                        android:gravity="center"
+                        android:text="Click to upload image"
+                        android:textColor="@color/color_gunmetal"
+                        android:textSize="@dimen/document_text"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layout_hide_photo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="1"
+                android:layout_marginBottom="40dp"
+                android:visibility="gone">
+
+                <ImageView
+                    android:id="@+id/img_frontimage"
+                    android:layout_width="0dp"
+                    android:layout_height="120dp"
+                    android:layout_gravity="center"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/ic_upload_nurse"
+                    android:layout_weight=".5"
+                    android:layout_marginRight="10dp"/>
+
+                <ImageView
+                    android:id="@+id/img_backimage"
+                    android:layout_width="0dp"
+                    android:layout_height="120dp"
+                    android:layout_gravity="center"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/ic_upload_nurse"
+                    android:layout_weight=".5"
+                    android:layout_marginLeft="10dp"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="1"
+                android:layout_marginBottom="40dp">
+
+                <Button
+                    android:id="@+id/btn_frontimage"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:background="@drawable/btn_diagnosis_shape"
+                    android:text="Front Image"
+                    android:textAllCaps="false"
+                    android:textColor="@color/color_white"
+                    android:textStyle="bold"
+                    android:layout_weight=".5"/>
+
+                <Button
+                    android:id="@+id/btn_backimage"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:background="@drawable/btn_diagnosis_shape"
+                    android:text="Back Image"
+                    android:textAllCaps="false"
+                    android:textColor="@color/color_white"
+                    android:textStyle="bold"
+                    android:layout_weight=".5"
+                    android:layout_marginLeft="10dp"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/type"
+                android:textColor="@color/color_gunmetal"
+                android:textSize="@dimen/document_text"/>
+
+            <LinearLayout
+                android:id="@+id/layout_address_spn"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:background="@drawable/edt_patient_shape"
+                android:layout_marginTop="5dp"
+                android:layout_marginRight="10dp">
+
+                <Spinner
+                    android:id="@+id/spn_patient_address"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+
+            </LinearLayout>
+
+            //3.3
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <TextView
+                    android:id="@+id/txt_addressproof"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:layout_marginBottom="10dp"
+                    android:layout_weight=".8"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:text="3.3 Upload Address Proof"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/document_text"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txt_address_proof"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:layout_marginBottom="10dp"
+                    android:layout_weight=".7"
+                    android:background="@drawable/download_shape"
+                    android:drawableRight="@drawable/ic_download"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:paddingLeft="5dp"
+                    android:text=""
+                    android:singleLine="true"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/document_text"
+                    android:textStyle="bold"
+                    android:padding="3dp"/>
+
+                <LinearLayout
+                    android:id="@+id/layout_address_proof"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"
+                    android:layout_marginTop="40dp"
+                    android:layout_weight=".5"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/image_address_proof"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:layout_gravity="center"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/ic_upload_nurse" />
+
+                    <TextView
+                        android:id="@+id/txt_address_click_upload"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="5dp"
+                        android:gravity="center"
+                        android:text="Click to upload image"
+                        android:textColor="@color/color_gunmetal"
+                        android:textSize="@dimen/document_text"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+            //3.4
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <TextView
+                    android:id="@+id/txt_upload_medical"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:layout_marginBottom="10dp"
+                    android:layout_weight=".8"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:text="3.4 Upload Medical Prescription"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/document_text"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txt_medical_license"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:layout_marginBottom="10dp"
+                    android:layout_weight=".7"
+                    android:singleLine="true"
+                    android:background="@drawable/download_shape"
+                    android:drawableRight="@drawable/ic_download"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:paddingLeft="5dp"
+                    android:text=""
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/document_text"
+                    android:textStyle="bold"
+                    android:padding="3dp"/>
+
+                <LinearLayout
+                    android:id="@+id/layout_medical_license"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"
+                    android:layout_marginTop="40dp"
+                    android:layout_weight=".5"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/image_medical_license"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:layout_gravity="center"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/ic_upload_nurse" />
+
+                    <TextView
+                        android:id="@+id/txt_upload_medical_image"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="5dp"
+                        android:gravity="center"
+                        android:text="Click to upload image"
+                        android:textColor="@color/color_gunmetal"
+                        android:textSize="@dimen/document_text"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btn_documents_submit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginBottom="@dimen/text_margin"
+                android:background="@drawable/btn_diagnosis_shape"
+                android:text="@string/submit_new"
+                android:textAllCaps="false"
+                android:textColor="@color/color_white"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+</LinearLayout>

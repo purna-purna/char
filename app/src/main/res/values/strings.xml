@@ -1,0 +1,81 @@
+<resources>
+    <string name="user_name">Username</string>
+    <string name="password">Password</string>
+    <string name="sign_up">Sign up</string>
+    <string name="next">Next</string>
+    <string name="skip">Skip</string>
+    <string name="start">Get Started</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <integer name="slide_animation_duration">550</integer>
+
+    <string name="slide_1_tittle">HealthE allow users to log in to the system after verifying credentials</string>
+    <string name="slide_2_title">HealthE allow users to view patient records and enroll new patient with their consent</string>
+    <string name="slide_3_title">HealthE allow users to record patient’s diagnosis and electronically record, print and analyse patient risks</string>
+
+    <string name="login">Login</string>
+    <string name="forgot_password">Forgot Password</string>
+    <string name="access_code">Access Code</string>
+    <string name="register_as">Request to register?</string>
+    <string name="submit">Verify now</string>
+    <string name="submit_selfie">Submit</string>
+    <string name="qr_code">Scan QR code of VitalZ-X</string>
+    <string name="place_qrcode">Place the QR code inside this area</string>
+    <string name="scanning_will_start_automatically">Scanning will start automatically</string>
+    <string name="patient_enroll">Patient Enrollment</string>
+    <string name="confirm">Confirm</string>
+
+    //consent informed
+    <string name="informed_consent_content">
+
+            <li>  XXX is pleased that you have chosen them for the screening procedure. As a person, you have the right to decline the Screening Procedure provided by XXX at any stage without prejudicing your future therapy. XXX and its technicians, nurses, etc., will endeavor to maintain your dignity and modesty at all times. In some circumstances, a degee of undress may be required but will be explained to you by your technician/nurse. If you wish, you are entitled to be accompanied during your Screening Procedure.</li>\n\n
+
+            <li>  I declare that the information given by me during registration, enrollment and assessment with regard to the Medical History &amp; other relevant Data related to my Health are true and correct.</li>\n\n
+
+            <li>  I agree that I have advised my Technician at the time of the Screening procedure about anything that may affect my screening.</li>\n\n
+
+            <li>  I agree that I have been given sufficient time during the overall screening process to elaborate my medical hostory and other relevant data related to my Health and that all the questions have been answered to my satisfaction and knowledge.</li>\n\n
+
+            <li>  I have been explained in detail the risk and benefits of the procedure.tests being performed on me. I understand that there can be general medical risks with the procedures and the same have been explained to me. I am aware of the Benefits from the Procedure including increased awareness to some of the medical risks that I may come to know as a result of the Screening Procedure. The risks, benefits, alternatives and complicaitions of the Screening Procedure have been explained and my questions are answered. I, the patient/screened, or someone representing me, has approved the same.</li>\n\n
+
+            <li>  I understand that all the Screening Procedures will be performed by qualified professionals who work within a defined scope of practice as defined by their relevant governing body.</li>\n\n
+
+            <li>  I understand and give consent to the fact that the data collected, is entered into a database and analysed and that I agree not to restrict the use of/share any data or results that arise fro the analysis to any third parties for scientific purposes only.</li>\n\n
+
+            <li>  I understand that I am required to inform my Doctor/Medical Professional of any changes to my health and medication in order to keep my medical records up to date.</li>\n\n
+
+            <li>  I understand the procedure prescribed for the Screening. I also know that the practice of medicine, diagnosis, etc., is not an exact dcience, I also know that no guarantee can be made about the outcome.</li>\n\n
+
+            <li>  I understand that the Technician/Nurse uses various devices, equipment or tools as a part of the procedure, and I give consent for the use of the same.</li>\n\n
+
+            <li>  I understand that any accidental/consequential/incidental injury may be caused by or during any of such Screening procedures for any reason whatsoever, and the same cannot be constued as deliberate and no legal action can/will be taken against xxx, its associates and staffs or management.</li>\n\n
+
+            <li>  I consent to the fact that there is every possibility for the tests to vary from one diagnosis conducted by a centre to the other diagnosis.</li>\n\n
+
+            <li>  I consent to the fact that Diagnosis is not an exact science and if the results are erroneous or abnormal, I shall disclose the same to the Company and get a proper anaylsis done from another diagnostic centre associated with a Registered Medical Practitioner for my personal satisfaction.</li>\n\n
+
+            <li>  I further understake that the company is not responsible for any presumtions and concusions I arrive at without propoer consultation with a Medical Practitioner/Specialist who is qualified to interpret such Diagnostic reports, Reporting units, and images, etc.</li>
+      </string>
+
+    <string name="i_agree">I Agree</string>
+    <string name="language">Language option can be changed anytime in settings. We will translate information to make your HealthE experience better.</string>
+    <string name="network_error">Please check your internet connection and try again later.</string>
+    <string name="error_status">Something went wrong\nTry again later!</string>
+    <string name="upload_request">Please upload a live Selfie of the user who has logged in.</string>
+    <string name="initiate_test">Initiate Test</string>
+    <string name="fetch_result">Fetch Result</string>
+    <string name="submit_new">Submit</string>
+    <string name="choose_your_language">Choose your language</string>
+    <string name="type">Type</string>
+    <string name="message_to_doctor">Message To Doctor</string>
+    <string name="doctor_name">Doctor Name</string>
+    <string name="speciality">Speciality</string>
+    <string name="search">Search</string>
+    <string name="close">Close</string>
+    <string name="previous">Previous</string>
+    <string name="txt_next">Next</string>
+    <string name="scan_qr">Scan QR</string>
+    <string name="ok">Ok</string>
+    <string name="cancel">Cancel</string>
+</resources>

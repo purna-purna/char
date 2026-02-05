@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_patient_enrll"
+            android:icon="@drawable/ic_dashboard"
+            android:iconTint="@color/color_black"
+            android:title="Dashboard" />
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@drawable/ic_account"
+            android:iconTint="@color/color_black"
+            android:title="Profile" />
+        <item
+            android:id="@+id/nav_nursing"
+            android:icon="@drawable/ic_face_black"
+            android:title="Patient Enrolled"
+            android:iconTint="@color/color_black" />
+        <item
+            android:id="@+id/nav_elderly_care"
+            android:icon="@drawable/ic_account"
+            android:title="Device Details"
+            android:iconTint="@color/color_black" />
+        <item
+            android:id="@+id/nav_health_care_management"
+            android:icon="@drawable/ic_sysnc_details"
+            android:title="Sync Details"
+            android:iconTint="@color/color_black" />
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/ic_settings"
+            android:title="Settings"
+            android:iconTint="@color/color_black" />
+        <item
+            android:id="@+id/nav_logout"
+            android:icon="@drawable/ic_exit"
+            android:title="Logout"
+            android:iconTint="@color/color_black" />
+
+        <item android:id="@+id/nav_session_request"
+            android:icon="@drawable/ic_clear"
+            android:title="Session Extend Request"
+            android:iconTint="@color/color_black"/>
+
+    </group>
+
+   <!-- <item android:title="Communicate">
+        <menu>
+            <item
+                android:id="@+id/nav_share"
+                android:icon="@drawable/ic_clear"
+                android:title="@string/login"  />
+            <item
+                android:id="@+id/nav_send"
+                android:icon="@drawable/ic_clear"
+                android:title="@string/login"  />
+        </menu>
+    </item>-->
+
+</menu>

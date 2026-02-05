@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E4E4E4"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="1"
+                android:layout_marginLeft="@dimen/margin">
+
+                <TextView
+                    android:id="@+id/txt_step"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:text="Step"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/text_size"
+                    android:textStyle="normal" />
+
+                <TextView
+                    android:id="@+id/tab_count_2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:text="3/3"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/text_size"
+                    android:textStyle="normal" />
+
+                <TextView
+                    android:id="@+id/txt_upload_documet"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:text="Upload Documents"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/text_size"
+                    android:textStyle="normal" />
+
+            </LinearLayout>
+
+            //android:background="@drawable/upload_shape"
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="@dimen/margin"
+                android:layout_marginLeft="@dimen/margin"
+                android:layout_marginRight="@dimen/margin"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="@dimen/margin"
+                    android:orientation="horizontal"
+                    android:weightSum="1">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="@dimen/text_margin"
+                        android:layout_weight=".5"
+                        android:background="@drawable/edt_patient_shape">
+
+                        <Spinner
+                            android:id="@+id/spn_ic_card"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:padding="@dimen/margin" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:orientation="horizontal"
+                    android:weightSum="1">
+
+                    <LinearLayout
+                        android:id="@+id/layout_id_card"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginLeft="10dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginRight="10dp"
+                        android:layout_marginBottom="5dp"
+                        android:layout_weight=".5"
+                        android:background="@drawable/in_cardshape"
+                        android:gravity="center"
+                        android:padding="@dimen/margin_top">
+
+                        <ImageView
+                            android:id="@+id/img_ic_card"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:layout_margin="5dp"
+                            android:src="@drawable/identitiy_card" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/layout_caputure_proof"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginLeft="10dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginRight="10dp"
+                        android:layout_marginBottom="5dp"
+                        android:layout_weight=".5"
+                        android:background="@drawable/in_cardshape"
+                        android:gravity="center"
+                        android:padding="@dimen/margin_top">
+
+                        <ImageView
+                            android:id="@+id/img_capture_photo"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:layout_margin="5dp"
+                            android:src="@drawable/capture_photo" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/margin_top"
+                    android:layout_marginTop="5dp"
+                    android:orientation="horizontal"
+                    android:weightSum="1">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="@dimen/text_margin"
+                        android:layout_weight=".5"
+                        android:background="@drawable/edt_patient_shape">
+
+                        <Spinner
+                            android:id="@+id/spn_address_id"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:padding="@dimen/margin" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:orientation="horizontal"
+                    android:weightSum="1">
+
+                    <LinearLayout
+                        android:id="@+id/layout_address_proof_fron"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginLeft="@dimen/margin_top"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginRight="@dimen/margin_top"
+                        android:layout_marginBottom="5dp"
+                        android:layout_weight=".5"
+                        android:background="@drawable/in_cardshape"
+                        android:gravity="center"
+                        android:padding="@dimen/margin_top">
+
+                        <ImageView
+                            android:id="@+id/img_address_card"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:layout_margin="5dp"
+                            android:src="@drawable/address_front" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/layout_address_proof_back"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginLeft="@dimen/margin_top"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginRight="@dimen/margin_top"
+                        android:layout_marginBottom="5dp"
+                        android:layout_weight=".5"
+                        android:background="@drawable/in_cardshape"
+                        android:gravity="center"
+                        android:padding="@dimen/margin_top">
+
+                        <ImageView
+                            android:id="@+id/img_address_card_back"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:layout_margin="5dp"
+                            android:src="@drawable/address_back" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/btn_upload_submit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="50dp"
+                    android:layout_marginBottom="@dimen/margin"
+                    android:background="@drawable/btn_patient_enrll_shape"
+                    android:padding="@dimen/margin_top"
+                    android:paddingStart="50dp"
+                    android:paddingEnd="50dp"
+                    android:text="@string/submit_new"
+                    android:textAllCaps="false"
+                    android:textColor="@color/color_white"
+                    android:textSize="@dimen/text_size"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

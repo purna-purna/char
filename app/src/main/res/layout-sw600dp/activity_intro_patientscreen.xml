@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/welcome_bg1"
+    android:orientation="vertical"
+    android:weightSum="1">
+
+    <include layout="@layout/toolbar"/>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+
+        <com.skyfishjy.library.RippleBackground
+            android:id="@+id/content"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_horizontal"
+            app:rb_color="#ffffff"
+            app:rb_duration="3000"
+            app:rb_type="strokeRipple"
+            app:rb_radius="55dp"
+            app:rb_rippleAmount="3"
+            app:rb_scale="6">
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/centerImage_"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:src="@drawable/nursing_new"
+                app:civ_border_color="@color/color_grey"
+                android:visibility="gone"/>
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                xmlns:app="http://schemas.android.com/apk/res-auto"
+                android:id="@+id/centerImage"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:src="@mipmap/patientenll_user"
+                app:civ_border_width="1dp"
+                app:civ_border_color="@color/color_white"
+                app:civ_circle_background_color="#eee"
+                android:layout_centerInParent="true"/>
+
+            <TextView
+                android:id="@+id/text_username"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/centerImage"
+                android:layout_centerInParent="true"
+                android:fontFamily="@font/sf_ui_regular"
+                android:text="Michael Lewis"
+                android:textColor="@color/color_darkblue"
+                android:textSize="@dimen/text_size" />
+
+        </com.skyfishjy.library.RippleBackground>
+
+        <TextView
+            android:id="@+id/text_welcome_to_healthe"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="24dp"
+            android:fontFamily="@font/sf_ui_regular"
+            android:text="Welcome to HEALTHe"
+            android:textColor="@color/color_darkblue"
+            android:textSize="@dimen/text_size"
+            android:gravity="center"
+            android:layout_gravity="bottom"/>
+
+    </FrameLayout>
+
+</LinearLayout>
+

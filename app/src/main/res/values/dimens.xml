@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="login_header">70dp</dimen>
+
+    <dimen name="login_header_size">32sp</dimen>
+    <dimen name="dots_height">30dp</dimen>
+    <dimen name="dots_margin_bottom">20dp</dimen>
+    <dimen name="img_width_height">200dp</dimen>
+    <dimen name="slide_title">30dp</dimen>
+    <dimen name="desc_padding">40dp</dimen>
+    <dimen name="slide_desc">16dp</dimen>
+    <dimen name="margin_top">10dp</dimen>
+    <dimen name="margin">15dp</dimen>
+    <dimen name="margin_left_right">5dp</dimen>
+    <dimen name="edt_margin">35dp</dimen>
+    <dimen name="text_margin">25dp</dimen>
+    <dimen name="edt_password_left">40dp</dimen>
+    <dimen name="text_size">20sp</dimen>
+    <dimen name="intro_img_top">20dp</dimen>
+    <dimen name="document_text">16sp</dimen>
+    <dimen name="txt_size_14">14sp</dimen>
+
+</resources>

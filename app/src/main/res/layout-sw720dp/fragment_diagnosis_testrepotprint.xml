@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/re_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/text_size"
+                android:background="@drawable/diagnosis_details"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="1">
+
+                    <TextView
+                        android:id="@+id/txt_patient_bmi"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/text_margin"
+                        android:layout_marginTop="@dimen/text_margin"
+                        android:layout_marginRight="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:layout_weight=".5"
+                        android:fontFamily="@font/sf_ui_regular"
+                        android:text="BMI "
+                        android:textColor="@android:color/black"
+                        android:textSize="@dimen/document_text"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/txt_patientbmioutcome"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/text_margin"
+                        android:layout_marginRight="@dimen/text_margin"
+                        android:layout_marginBottom="10dp"
+                        android:layout_weight=".5"
+                        android:fontFamily="@font/sf_ui_regular"
+                        android:text="BMI_OUTCOME"
+                        android:textColor="@android:color/black"
+                        android:textSize="@dimen/document_text"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="1">
+
+                    <EditText
+                        android:id="@+id/edt_patient_bmi"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/text_margin"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginRight="10dp"
+                        android:layout_weight=".5"
+                        android:background="@drawable/edt_patient_shape"
+                        android:backgroundTint="#ECFAFB"
+                        android:alpha="5"
+                        android:maxLines="1"
+                        android:editable="false"
+                        android:padding="@dimen/margin_top"
+                        android:singleLine="true"
+                        android:textColor="@android:color/black"
+                        android:textStyle="bold"/>
+
+                    <EditText
+                        android:id="@+id/edt_patient_bmi_outcome"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginRight="@dimen/text_margin"
+                        android:layout_weight=".5"
+                        android:background="@drawable/edt_patient_shape"
+                        android:maxLines="1"
+                        android:backgroundTint="#ECFAFB"
+                        android:alpha="5"
+                        android:editable="false"
+                        android:padding="@dimen/margin_top"
+                        android:singleLine="true"
+                        android:textColor="@color/color_black"
+                        android:textStyle="bold"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="1">
+
+                    <TextView
+                        android:id="@+id/txt_bai"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/text_margin"
+                        android:layout_marginTop="@dimen/text_margin"
+                        android:layout_marginRight="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:layout_weight=".5"
+                        android:fontFamily="@font/sf_ui_regular"
+                        android:text="BAI"
+                        android:textColor="@android:color/black"
+                        android:textSize="@dimen/document_text"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/txt_bai_outcome"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/text_margin"
+                        android:layout_marginRight="@dimen/text_margin"
+                        android:layout_marginBottom="10dp"
+                        android:layout_weight=".5"
+                        android:fontFamily="@font/sf_ui_regular"
+                        android:text="BAI_OUTCOME"
+                        android:textColor="@android:color/black"
+                        android:textSize="@dimen/document_text"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="1">
+
+                    <EditText
+                        android:id="@+id/edt_bai"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/text_margin"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginRight="10dp"
+                        android:layout_weight=".5"
+                        android:background="@drawable/edt_patient_shape"
+                        android:backgroundTint="#ECFAFB"
+                        android:alpha="5"
+                        android:maxLines="1"
+                        android:editable="false"
+                        android:padding="@dimen/margin_top"
+                        android:singleLine="true"
+                        android:textColor="@color/color_black"
+                        android:textStyle="bold"/>
+
+                    <EditText
+                        android:id="@+id/edt_bai_outcome"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginRight="@dimen/text_margin"
+                        android:layout_weight=".5"
+                        android:background="@drawable/edt_patient_shape"
+                        android:maxLines="1"
+                        android:editable="false"
+                        android:backgroundTint="#ECFAFB"
+                        android:alpha="5"
+                        android:padding="@dimen/margin_top"
+                        android:singleLine="true"
+                        android:textColor="@color/color_black"
+                        android:textStyle="bold"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="1">
+
+                    <TextView
+                        android:id="@+id/txt_whtr"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/text_margin"
+                        android:layout_marginTop="@dimen/text_margin"
+                        android:layout_marginRight="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:layout_weight=".5"
+                        android:fontFamily="@font/sf_ui_regular"
+                        android:text="WHTR"
+                        android:textColor="@android:color/black"
+                        android:textSize="@dimen/document_text"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/txt_whtr_outcome"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/text_margin"
+                        android:layout_marginRight="@dimen/text_margin"
+                        android:layout_marginBottom="10dp"
+                        android:layout_weight=".5"
+                        android:fontFamily="@font/sf_ui_regular"
+                        android:text="WHTR_OUTCOME"
+                        android:textColor="@android:color/black"
+                        android:textSize="@dimen/document_text"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="1"
+                    android:layout_marginBottom="@dimen/text_margin">
+
+                    <EditText
+                        android:id="@+id/edt_whtr"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/text_margin"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginRight="10dp"
+                        android:layout_weight=".5"
+                        android:background="@drawable/edt_patient_shape"
+                        android:backgroundTint="#ECFAFB"
+                        android:alpha="5"
+                        android:maxLines="1"
+                        android:editable="false"
+                        android:padding="@dimen/margin_top"
+                        android:singleLine="true"
+                        android:textColor="@color/color_black"
+                        android:textStyle="bold"/>
+
+                    <EditText
+                        android:id="@+id/edt_whtr_outcome"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginRight="@dimen/text_margin"
+                        android:layout_weight=".5"
+                        android:background="@drawable/edt_patient_shape"
+                        android:maxLines="1"
+                        android:editable="false"
+                        android:backgroundTint="#ECFAFB"
+                        android:alpha="5"
+                        android:padding="@dimen/margin_top"
+                        android:singleLine="true"
+                        android:textColor="@color/color_black"
+                        android:textStyle="bold"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rcy_testviewreport"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/margin_top" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

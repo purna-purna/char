@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/parent_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/welcome_bg1"
+    android:orientation="vertical">
+
+    <include layout="@layout/toolbar"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="100dp"
+        android:layout_marginRight="20dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txt_user_verification"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:gravity="center"
+            android:text="User Verification"
+            android:textSize="@dimen/text_size"
+            android:textStyle="bold"
+            android:fontFamily="@font/sf_ui_regular"
+            android:textColor="@color/color_darkblue"/>
+
+        <TextView
+            android:id="@+id/txt_upload_request"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:gravity="center"
+            android:text="@string/upload_request"
+            android:justificationMode="inter_word"
+            android:textSize="@dimen/text_size"
+            android:textStyle="bold"
+            android:textColor="@color/color_darkblue"/>
+
+    </LinearLayout>
+
+    <RelativeLayout
+        android:id="@+id/layout_selfie"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center">
+
+        <ImageView
+            android:id="@+id/img_selfie"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:src="@drawable/ic_upload_nurse"/>
+
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/txt_selfie"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Click to upload Selfie Image"
+        android:layout_centerInParent="true"
+        android:layout_below="@+id/layout_selfie"
+        android:layout_marginTop="5dp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:fontFamily="@font/sf_ui_regular"
+        android:textSize="@dimen/text_size"/>
+
+    <TextView
+        android:id="@+id/btn_submit_selfie"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt_selfie"
+        android:layout_centerInParent="true"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/otp_verify_shape"
+        android:text="@string/submit_selfie"
+        android:textAllCaps="false"
+        android:paddingStart="30dp"
+        android:paddingRight="20dp"
+        android:gravity="center"
+        android:textSize="@dimen/text_size"
+        android:drawableRight="@drawable/ic_arrow_forward"
+        android:drawablePadding="10dp"
+        android:textColor="@android:color/black"
+        android:textStyle="bold"
+        android:padding="10dp"/>
+
+</RelativeLayout>

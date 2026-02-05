@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="@dimen/margin_top"
+        android:background="@drawable/adapter_shape"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="1">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight=".7">
+
+            <TextView
+                android:id="@+id/txt_height"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/margin_top"
+                android:fontFamily="@font/sf_ui_regular"
+                android:text="Blood\nTemperature"
+                android:textColor="@color/color_black"
+                android:textStyle="normal"
+                android:layout_marginTop="@dimen/margin_top"
+                android:textSize="@dimen/txt_size_14"/>
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/img_height"
+                android:layout_width="0dp"
+                android:layout_height="30dp"
+                android:src="@drawable/ic_arrow_forward"
+                android:layout_marginTop="@dimen/margin_left_right"
+                android:layout_weight=".3"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txt_centimetre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/margin_top"
+            android:layout_marginTop="@dimen/margin_top"
+            android:fontFamily="@font/sf_ui_regular"
+            android:text="181 cms"
+            android:textColor="@color/color_black"
+            android:textStyle="normal"
+            android:textSize="@dimen/txt_size_14"
+            android:layout_marginBottom="@dimen/margin_top"/>
+
+    </LinearLayout>
+
+</LinearLayout>

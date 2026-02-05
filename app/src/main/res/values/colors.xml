@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!--    #56E7A5-->
+    <color name="colorPrimary">#56E7A5</color>
+    <color name="new_app_color">#1E5FD8</color>
+    <color name="new_app_color1">#3B82F6</color>
+
+    // 008577
+<!--    30D7D7-->
+    <color name="colorPrimaryDark">#1E5FD8</color>
+    //00574B
+    <color name="colorAccent">#32323B</color>
+    //D81B60
+    <color name="colorRed">#D6320E</color>
+    <color name="color_lightRed">#FFEBE7</color>
+
+    <color name="color_green">#359D6E</color>
+
+    <color name="color_orange">#ff8000</color>
+    <color name="color_orange_">#E3E4FA</color>
+    //CCCCFF
+    <color name="color_lightblue">#808080</color>
+    <color name="color_orange2">#c0c0c0</color>
+    <color name="color_white">#ffffff</color>
+    <color name="color_grey">#808080</color>
+    <color name="color_darkblue">#2D2465</color>
+
+    <color name="color_azure">#f0ffff</color>
+    <color name="color_red">#A84832</color>
+    <color name="color_light_red">#983E2A</color>
+
+    <color name="color_light_grey">#C4C4C4</color>
+    <color name="color_transparent">#99000000</color>
+    <color name="color_bluelight">#17AFAF</color>
+    <color name="color_platinum_grey">#F9F9F9</color>
+
+    //intro color
+    <color name="bg_screen1">#30D7D7</color>
+    <color name="color_black">#000000</color>
+    <color name="color_gunmetal">#2C3539</color> // 413839
+
+    <color name="color_blue">#4B8DF7</color>
+
+    <!-- dots inactive colors -->
+    <color name="dot_dark_screen1">#d1395c</color>
+    <color name="dot_dark_screen2">#14a895</color>
+    <color name="dot_dark_screen3">#2278d4</color>
+    <color name="dot_dark_screen4">#a854d4</color>
+
+    <!-- dots active colors -->
+    <color name="dot_light_screen1">#f98da5</color>
+    <color name="dot_light_screen2">#8cf9eb</color>
+    <color name="dot_light_screen3">#93c6fd</color>
+    <color name="dot_light_screen4">#e4b5fc</color>
+
+    <array name="array_dot_active">
+        <item>@color/dot_light_screen1</item>
+        <item>@color/dot_light_screen2</item>
+        <item>@color/dot_light_screen3</item>
+    </array>
+
+    <array name="array_dot_inactive">
+        <item>@color/dot_dark_screen1</item>
+        <item>@color/dot_dark_screen2</item>
+        <item>@color/dot_dark_screen3</item>
+    </array>
+
+</resources>

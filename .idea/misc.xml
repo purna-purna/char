@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="app/src/main/res/drawable/ic_lock.xml" value="0.18" />
+        <entry key="app/src/main/res/drawable/ic_pin.xml" value="0.18" />
+        <entry key="app/src/main/res/drawable/ic_pin_24.xml" value="0.1955" />
+        <entry key="app/src/main/res/layout-sw480dp/fragment_patient_diagnosis_1.xml" value="0.7093253968253969" />
+        <entry key="app/src/main/res/layout-sw480dp/fragment_patient_enrolled.xml" value="0.5325" />
+        <entry key="app/src/main/res/layout-sw480dp/fragment_patient_information.xml" value="0.4965034965034965" />
+        <entry key="app/src/main/res/layout-sw480dp/layout_vitalz_device_alert.xml" value="0.5873015873015873" />
+        <entry key="app/src/main/res/layout-sw600dp/fragment_patient_enrolled.xml" value="0.416015625" />
+        <entry key="app/src/main/res/layout-sw600dp/fragment_patient_information.xml" value="0.5576923076923077" />
+        <entry key="app/src/main/res/layout-sw600dp/layout_vitalz_device_alert.xml" value="0.47435897435897434" />
+        <entry key="app/src/main/res/layout-sw720dp/fragment_patient_enrolled.xml" value="0.16640625" />
+        <entry key="app/src/main/res/layout-sw720dp/fragment_patient_information.xml" value="0.23770491803278687" />
+        <entry key="app/src/main/res/layout-sw720dp/layout_recyclerview_popup.xml" value="0.16640625" />
+        <entry key="app/src/main/res/layout-sw720dp/layout_vitalz_device_alert.xml" value="0.20218579234972678" />
+        <entry key="app/src/main/res/layout/activity_diagnosis_examine.xml" value="0.2644927536231884" />
+        <entry key="app/src/main/res/layout/activity_diagnosis_list.xml" value="0.2916666666666667" />
+        <entry key="app/src/main/res/layout/activity_main.xml" value="0.2644927536231884" />
+        <entry key="app/src/main/res/layout/activity_qr_code.xml" value="0.22056159420289856" />
+        <entry key="app/src/main/res/layout/adapter_diagnosis_check_list_tile.xml" value="0.2644927536231884" />
+        <entry key="app/src/main/res/layout/adapter_diagnosis_check_list_title_tile.xml" value="0.2803442028985507" />
+        <entry key="app/src/main/res/layout/adapter_patient_child_diagnosis.xml" value="0.26811594202898553" />
+        <entry key="app/src/main/res/layout/adapter_patient_child_diagnosis_title.xml" value="0.3072916666666667" />
+        <entry key="app/src/main/res/layout/app_bar_main.xml" value="0.2644927536231884" />
+        <entry key="app/src/main/res/layout/fragment_patient_diagnosis_1.xml" value="0.31521739130434784" />
+        <entry key="app/src/main/res/layout/fragment_patient_enrolled.xml" value="0.19067028985507245" />
+        <entry key="app/src/main/res/layout/fragment_patient_information.xml" value="0.16510416666666666" />
+        <entry key="app/src/main/res/layout/layout_recyclerview_popup.xml" value="0.3223958333333333" />
+        <entry key="app/src/main/res/layout/layout_vitalz_device_alert.xml" value="0.3223958333333333" />
+      </map>
+    </option>
+  </component>
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="jbr-21" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

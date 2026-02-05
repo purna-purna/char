@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/dynamiclayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/layout_hidenview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/layout_title"
+            android:orientation="horizontal"
+            android:visibility="visible">
+
+            <TextView
+                android:id="@+id/txt_blood_systolic"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="@dimen/text_margin"
+                android:layout_marginRight="10dp"
+                android:layout_marginBottom="10dp"
+                android:fontFamily="@font/sf_ui_regular"
+                android:text="Blood Pressure Systolic(mmhg)"
+                android:textColor="@android:color/black"
+                android:textSize="@dimen/txt_size_14"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:visibility="visible">
+
+            <EditText
+                android:id="@+id/edt_blood_systolic"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginRight="10dp"
+                android:layout_weight=".5"
+                android:background="@drawable/edt_patient_shape"
+                android:drawableLeft="@drawable/ic_clipboard"
+                android:maxLines="1"
+                android:padding="@dimen/margin_top"
+                android:singleLine="true"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layout_graph_visible"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/txt_ecg_graph"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:fontFamily="@font/sf_ui_regular"
+                android:text="Click To Upload ECG Graph"
+                android:textColor="@color/color_black"
+                android:textSize="@dimen/text_size"
+                android:textStyle="normal" />
+
+            <ImageView
+                android:id="@+id/image_ecg_graph"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_ecg_graph" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layout_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="@dimen/text_margin"
+            android:gravity="center|bottom"
+            android:orientation="horizontal"
+            android:weightSum="1.5"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/btn_initiate_test"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="10dp"
+                android:layout_weight=".75"
+                android:background="@drawable/btn_diagnosis_shape"
+                android:gravity="center"
+                android:padding="5dp"
+                android:text="@string/initiate_test"
+                android:textColor="@color/color_white"
+                android:textStyle="normal" />
+
+            <TextView
+                android:id="@+id/btn_fetch_test"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="5dp"
+                android:layout_weight=".75"
+                android:background="@drawable/btn_diagnosis_shape"
+                android:gravity="center"
+                android:padding="5dp"
+                android:text="@string/fetch_result"
+                android:textColor="@color/color_white"
+                android:textStyle="normal" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+</LinearLayout>

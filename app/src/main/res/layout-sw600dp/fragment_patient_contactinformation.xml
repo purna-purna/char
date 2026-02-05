@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="1">
+
+                <TextView
+                    android:id="@+id/txt_step"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/text_margin"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:text="Step"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/text_size"
+                    android:textStyle="normal" />
+
+                <TextView
+                    android:id="@+id/tab_count_2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:text="2/3"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/text_size"
+                    android:textStyle="normal" />
+
+                <TextView
+                    android:id="@+id/txt_contactinfo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:text="Contact Information"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/text_size"
+                    android:textStyle="normal" />
+
+            </LinearLayout>
+
+            // country state
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="1">
+
+                <TextView
+                    android:id="@+id/txt_patient_country"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/text_margin"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:layout_marginBottom="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_weight=".5"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:text="Country *"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/text_size"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txt_patient_state"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:layout_marginBottom="10dp"
+                    android:layout_weight=".5"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:layout_marginRight="@dimen/text_margin"
+                    android:text="State *"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/text_size"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="1">
+
+                <LinearLayout
+                    android:id="@+id/layout_spn_country"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight=".5"
+                    android:background="@drawable/edt_patient_shape"
+                    android:layout_marginRight="10dp"
+                    android:layout_marginLeft="@dimen/text_margin"
+                    android:padding="@dimen/margin_top"
+                    android:layout_marginTop="5dp" >
+
+                    <Spinner
+                        android:id="@+id/spn_patient_country"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/layout_spn_state"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight=".5"
+                    android:background="@drawable/edt_patient_shape"
+                    android:layout_marginRight="@dimen/text_margin"
+                    android:padding="@dimen/margin_top"
+                    android:layout_marginTop="5dp" >
+
+                    <Spinner
+                        android:id="@+id/spn_patient_state"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            // district and city
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="1">
+
+                <TextView
+                    android:id="@+id/txt_patient_district"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/text_margin"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:layout_marginBottom="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_weight=".5"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:text="District *"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/text_size"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txt_patient_city"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:layout_marginBottom="10dp"
+                    android:layout_weight=".5"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:layout_marginRight="@dimen/text_margin"
+                    android:text="City *"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/text_size"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="1">
+
+                <LinearLayout
+                    android:id="@+id/layout_spn_district"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight=".5"
+                    android:background="@drawable/edt_patient_shape"
+                    android:layout_marginRight="10dp"
+                    android:layout_marginLeft="@dimen/text_margin"
+                    android:layout_marginTop="5dp"
+                    android:padding="@dimen/margin_top">
+
+                    <Spinner
+                        android:id="@+id/spn_patient_district"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/layout_spn_city"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight=".5"
+                    android:background="@drawable/edt_patient_shape"
+                    android:layout_marginRight="@dimen/text_margin"
+                    android:layout_marginTop="5dp"
+                    android:padding="@dimen/margin_top">
+
+                    <Spinner
+                        android:id="@+id/spn_patient_city"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            // pin code mobilenumber
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="1">
+
+                <TextView
+                    android:id="@+id/txt_patient_pincode"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/text_margin"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:layout_marginBottom="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_weight=".5"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:text="Pincode *"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/text_size"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txt_patient_mobileno"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:layout_marginBottom="10dp"
+                    android:layout_weight=".5"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:layout_marginRight="@dimen/text_margin"
+                    android:text="Mobile Number *"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/text_size"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="1">
+
+                <EditText
+                    android:id="@+id/edt_patient_pincode"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/text_margin"
+                    android:layout_marginRight="10dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_weight=".5"
+                    android:singleLine="true"
+                    android:background="@drawable/edt_patient_shape"
+                    android:maxLines="1"
+                    android:inputType="number"
+                    android:padding="@dimen/margin_top"
+                    android:maxLength="6"/>
+
+                <EditText
+                    android:id="@+id/edt_patient_mobileno"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginRight="@dimen/text_margin"
+                    android:layout_weight=".5"
+                    android:background="@drawable/edt_patient_shape"
+                    android:maxLines="1"
+                    android:singleLine="true"
+                    android:inputType="number"
+                    android:padding="@dimen/margin_top"
+                    android:maxLength="10"/>
+
+            </LinearLayout>
+
+            // alternative mobileno
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="1">
+
+                <TextView
+                    android:id="@+id/txt_patient_alternate_mobileno"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/text_margin"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:layout_marginBottom="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_weight=".5"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:text="Alternate Number"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/text_size"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="1">
+
+                <EditText
+                    android:id="@+id/edt_patient_alernate_mobileno"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/text_margin"
+                    android:layout_marginRight="10dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_weight=".5"
+                    android:singleLine="true"
+                    android:background="@drawable/edt_patient_shape"
+                    android:maxLines="1"
+                    android:inputType="number"
+                    android:padding="@dimen/margin_top"
+                    android:maxLength="10"/>
+
+                <EditText
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginRight="@dimen/text_margin"
+                    android:layout_weight=".5"
+                    android:background="@drawable/edt_patient_shape"
+                    android:maxLines="1"
+                    android:singleLine="true"
+                    android:inputType="number"
+                    android:padding="@dimen/margin_top"
+                    android:visibility="invisible"/>
+
+            </LinearLayout>
+
+            // patient enrollmet remarks
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="1">
+
+                <TextView
+                    android:id="@+id/txt_patient_enrollment_remarks"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/text_margin"
+                    android:layout_marginTop="@dimen/text_margin"
+                    android:layout_marginBottom="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_weight=".5"
+                    android:fontFamily="@font/sf_ui_regular"
+                    android:text="Enrollment Remarks"
+                    android:textColor="@color/color_gunmetal"
+                    android:textSize="@dimen/text_size"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/edt_patient_enrllomentremarks"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/text_margin"
+                android:layout_marginRight="@dimen/text_margin"
+                android:layout_marginTop="5dp"
+                android:layout_weight=".5"
+                android:background="@drawable/edt_patient_shape"
+                android:gravity="top|left"
+                android:minLines="4"
+                android:maxLines="8"
+                android:inputType="textMultiLine"
+                android:padding="@dimen/margin_top"
+                android:scrollbars="vertical"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:weightSum="1">
+
+                <Button
+                    android:id="@+id/btn_patient_enrll_rest"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Reset"
+                    android:textAllCaps="false"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginBottom="40dp"
+                    android:layout_marginLeft="@dimen/text_size"
+                    android:layout_marginRight="10dp"
+                    android:background="@drawable/btn_patient_enrll_shape"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold"
+                    android:layout_weight=".5"/>
+
+                <Button
+                    android:id="@+id/btn_patient_enrllcontact_next"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Next"
+                    android:textAllCaps="false"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginBottom="40dp"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="@dimen/text_size"
+                    android:background="@drawable/btn_patient_enrll_shape"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold"
+                    android:layout_weight=".5"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

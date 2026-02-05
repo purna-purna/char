@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/parent_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/welcome_bg1"
+    android:orientation="vertical">
+
+    <include layout="@layout/toolbar"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="100dp"
+        android:layout_marginRight="20dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txt_verification_code"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:gravity="center"
+            android:text="Verification Code"
+            android:textSize="@dimen/text_size"
+            android:textStyle="bold"
+            android:fontFamily="@font/sf_ui_regular"
+            android:textColor="@color/color_darkblue"/>
+
+        <TextView
+            android:id="@+id/txt_mobile_field"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:gravity="center"
+            android:text="Please enter the verification code sent to +91 88******18"
+            android:textSize="@dimen/text_size"
+            android:textStyle="bold"
+            android:textColor="@color/color_darkblue"/>
+
+        <TextView
+            android:id="@+id/txt_user_mobile_number"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="10dp"
+            android:text="(+91-96XXXXXX63)"
+            android:textStyle="bold"
+            android:visibility="gone"/>
+
+    </LinearLayout>
+
+    <RelativeLayout
+        android:id="@+id/layout_otp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center">
+
+        <com.goodiebag.pinview.Pinview
+            android:id="@+id/edt_otp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            app:cursorVisible="false"
+            app:forceKeyboard="false"
+            app:hint=""
+            app:inputType="number"
+            app:password="false"
+            app:pinBackground="@drawable/otp_shape"
+            app:pinHeight="50dp"
+            app:pinLength="4"
+            app:pinWidth="50dp" />
+
+        <TextView
+            android:id="@+id/txt_expire_otp_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/edt_otp"
+            android:text="Code Expires on"
+            android:layout_centerInParent="true"
+            android:fontFamily="@font/sf_ui_regular"
+            android:visibility="gone"/>
+
+        <TextView
+            android:id="@+id/txt_otp_code"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="12:00"
+            android:layout_below="@+id/edt_otp"
+            android:layout_alignLeft="@+id/txt_expire_otp_time"
+            android:layout_marginLeft="100dp"
+            android:gravity="center"
+            android:fontFamily="@font/sf_ui_regular"
+            android:layout_centerInParent="true"
+            android:visibility="gone"/>
+
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/btn_submit_otp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/layout_otp"
+        android:layout_centerInParent="true"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/otp_verify_shape"
+        android:text="@string/submit"
+        android:textAllCaps="false"
+        android:paddingStart="30dp"
+        android:paddingRight="20dp"
+        android:gravity="center"
+        android:textSize="@dimen/text_size"
+        android:drawableRight="@drawable/ic_arrow_forward"
+        android:drawablePadding="10dp"
+        android:textColor="@android:color/black"
+        android:textStyle="bold"
+        android:padding="10dp"/>
+
+    <TextView
+        android:id="@+id/txt_receive_not"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/sf_ui_regular"
+        android:text="Did't receive any code?"
+        android:gravity="center"
+        android:layout_below="@+id/btn_submit_otp"
+        android:layout_marginTop="30dp"
+        android:textColor="@color/color_darkblue"
+        android:textSize="@dimen/text_size"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/txt_resend_otp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/sf_ui_regular"
+        android:text="RESEND NEW OTP CODE"
+        android:gravity="center"
+        android:layout_below="@+id/txt_receive_not"
+        android:textColor="@color/color_red"
+        android:textStyle="bold"
+        android:textSize="@dimen/text_size"/>
+
+</RelativeLayout>
